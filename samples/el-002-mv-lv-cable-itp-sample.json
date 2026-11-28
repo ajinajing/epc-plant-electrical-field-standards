@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "generated_by": "Selphoria — EPC Electrical Field Standards",
+  "description": "Open sample of the inspection & test plan (ITP) schema used in the Selphoria Electrical MS / ITP / RA Master Pack, Volume 2. Ten inspection rows of work package 002 (MV & LV power cable laying), published so the data structure and the numbering convention can be adopted, exchanged and validated before any commercial document is bought.",
+  "document": {
+    "document_number": "[PROJ]-EL-ITP-002",
+    "revision": "00",
+    "title": "Inspection and Test Plan — MV and LV Power Cable Laying",
+    "work_package": "002",
+    "discipline": "Electrical & Instrumentation",
+    "linked_documents": {
+      "method_statement": "[PROJ]-EL-MS-002",
+      "risk_assessment": "[PROJ]-EL-RA-002"
+    },
+    "step_numbering": "Each step number is the clause number of section 6 of the linked Method Statement; ITP step 6.4.1 verifies MS clause 6.4.1. The trace runs in both directions."
+  },
+  "scope_note": "The complete ITP-002 sheet carries 18 inspection rows across stages A to G. This file publishes 10 of them (at least one per stage) as a schema sample. Rows are reproduced with the acceptance values as defaults; the project specification or the manufacturer's instruction prevails where it is more stringent.",
+  "placeholders": {
+    "[PROJ]": "Your project code. Replace it once; every document number and cross-reference follows.",
+    "[Company Name]": "Contractor name."
+  },
+  "inspection_status_codes": {
+    "H": {
+      "name": "Hold",
+      "definition": "Work shall not proceed beyond this point without the Engineer's attendance or written release.",
+      "effect_on_work": "Work stops until released"
+    },
+    "W": {
+      "name": "Witness",
+      "definition": "The Engineer is notified and may attend; the activity proceeds on the notified schedule if he does not.",
+      "effect_on_work": "Proceed if no attendance"
+    },
+    "R": {
+      "name": "Review",
+      "definition": "Record or certificate is submitted for the Engineer's review and acceptance after the activity.",
+      "effect_on_work": "Submit record after activity"
+    },
+    "S": {
+      "name": "Surveillance",
+      "definition": "Contractor's own inspection; the Engineer may sample at any time without notification.",
+      "effect_on_work": "Engineer may sample"
+    },
+    "M": {
+      "name": "Monitoring",
+      "definition": "Standing supervision or monitoring of the activity, no formal record raised.",
+      "effect_on_work": "Continuous supervision"
+    }
+  },
+  "stages": [
+    "A – Pre-construction",
+    "B – Material receipt",
+    "C – Route preparation",
+    "D – Pulling",
+    "E – Dressing",
+    "F – Testing",
+    "G – Final"
+  ],
+  "columns": {
+    "step": "Clause number of the linked Method Statement that this inspection verifies.",
+    "stage": "Construction stage the row belongs to (A to G).",
+    "activity": "The inspection or test to be performed.",
+    "acceptance_criteria": "Default acceptance value with its basis; project specification or OEM value prevails where stricter.",
+    "reference": "Governing standard, drawing or project document.",
+    "frequency": "How often the inspection is performed (every drum, every cable, every bend, each route, per system).",
+    "contractor": "Inspection status assigned to the Contractor.",
+    "qaqc": "Inspection status assigned to Contractor QA/QC.",
+    "engineer": "Inspection status assigned to the Client / Engineer.",
+    "record_form": "Record form the inspection is filed on in the test pack.",
+    "hold_point": "true where any party holds the work (status H)."
+  },
+  "rows": [
+    {
+      "step": "6.1.2",
+      "stage": "A – Pre-construction",
+      "activity": "Civil readiness of duct bank, trench and tray",
+      "acceptance_criteria": "Ducts proved; bedding ≥ 100 mm; tray installed and identified; no standing water",
+      "reference": "IEC 61936-1",
+      "frequency": "Each section",
+      "contractor": "H",
+      "qaqc": "S",
+      "engineer": "S",
+      "record_form": "FR-02-05",
+      "hold_point": true
+    },
+    {
+      "step": "6.2.1",
+      "stage": "B – Material receipt",
+      "activity": "Drum receipt inspection and certification",
+      "acceptance_criteria": "Drum data and factory test certificate complete; no sheath or drum damage",
+      "reference": "IEC 60502-1 / -2",
+      "frequency": "Every drum",
+      "contractor": "H",
+      "qaqc": "S",
+      "engineer": "R",
+      "record_form": "FR-02-01",
+      "hold_point": true
+    },
+    {
+      "step": "6.2.3",
+      "stage": "B – Material receipt",
+      "activity": "Pre-laying insulation resistance test",
+      "acceptance_criteria": "LV ≥ 100 MΩ at 1 kV DC; MV ≥ 500 MΩ at 2.5 kV DC",
+      "reference": "IEC 60502-1 / -2",
+      "frequency": "Every drum",
+      "contractor": "H",
+      "qaqc": "W",
+      "engineer": "S",
+      "record_form": "FR-02-03",
+      "hold_point": true
+    },
+    {
+      "step": "6.3.2",
+      "stage": "C – Route preparation",
+      "activity": "Segregation of power from control and instrumentation cable",
+      "acceptance_criteria": "≥ 300 mm separation or metallic barrier; crossings at right angles",
+      "reference": "IEC 61000-5-2",
+      "frequency": "Each route",
+      "contractor": "S",
+      "qaqc": "W",
+      "engineer": "S",
+      "record_form": "FR-02-05",
+      "hold_point": false
+    },
+    {
+      "step": "6.4.1",
+      "stage": "D – Pulling",
+      "activity": "Pulling operation and tension control",
+      "acceptance_criteria": "Tension ≤ 50 N/mm² Cu, ≤ 30 N/mm² Al; speed ≤ 10 m/min; no sheath abrasion",
+      "reference": "IEC 60502-2 / OEM",
+      "frequency": "Every pull",
+      "contractor": "S",
+      "qaqc": "S",
+      "engineer": "S",
+      "record_form": "FR-02-02",
+      "hold_point": false
+    },
+    {
+      "step": "6.5.1",
+      "stage": "E – Dressing",
+      "activity": "Above-ground dressing and securing",
+      "acceptance_criteria": "Single layer, straight, no crossing; ties at 1.5 m and at every bend",
+      "reference": "IEC 61537 / OEM",
+      "frequency": "Each run",
+      "contractor": "H",
+      "qaqc": "W",
+      "engineer": "S",
+      "record_form": "FR-02-05",
+      "hold_point": true
+    },
+    {
+      "step": "6.5.2",
+      "stage": "E – Dressing",
+      "activity": "Bending radius verification",
+      "acceptance_criteria": "≥ 12 × D single-core, ≥ 15 × D multi-core, or OEM value",
+      "reference": "IEC 60502-1 / -2",
+      "frequency": "Every bend",
+      "contractor": "S",
+      "qaqc": "S",
+      "engineer": "S",
+      "record_form": "FR-02-05",
+      "hold_point": false
+    },
+    {
+      "step": "6.6.1",
+      "stage": "F – Testing",
+      "activity": "Post-laying insulation resistance",
+      "acceptance_criteria": "LV ≥ 100 MΩ at 1 kV DC; MV ≥ 500 MΩ at 2.5 kV DC; not below 70 % of the pre-laying value",
+      "reference": "IEC 60502-1 / -2 / IEC 60364-6",
+      "frequency": "Every cable",
+      "contractor": "H",
+      "qaqc": "W",
+      "engineer": "W",
+      "record_form": "FR-02-03",
+      "hold_point": true
+    },
+    {
+      "step": "6.6.3",
+      "stage": "F – Testing",
+      "activity": "MV after-laying dielectric test (where specified)",
+      "acceptance_criteria": "3.5 × U0 DC or 2.5 × U0 VLF for 15 min without breakdown",
+      "reference": "IEC 60502-4 / IEEE 400.2",
+      "frequency": "Every MV circuit",
+      "contractor": "H",
+      "qaqc": "H",
+      "engineer": "W",
+      "record_form": "FR-02-04",
+      "hold_point": true
+    },
+    {
+      "step": "6.7.1",
+      "stage": "G – Final",
+      "activity": "Final walk-down and punch list",
+      "acceptance_criteria": "No open item affecting completion; Annex A checklist signed",
+      "reference": "This MS",
+      "frequency": "Each route",
+      "contractor": "H",
+      "qaqc": "H",
+      "engineer": "H",
+      "record_form": "FR-02-05",
+      "hold_point": true
+    }
+  ],
+  "disclaimer": "Generic template data, not a project deliverable and not engineering or legal advice. Not affiliated with, endorsed by or certified by IEC, IEEE or any standards body; standards are cited by number for identification only. Verify every value against the governing specification before use on live equipment. MIT Licence, copyright (c) 2026 Selphoria."
+}

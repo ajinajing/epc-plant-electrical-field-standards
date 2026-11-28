@@ -1,0 +1,11 @@
+step,stage,activity,acceptance_criteria,reference,frequency,contractor,qaqc,engineer,record_form,hold_point
+6.1.2,A – Pre-construction,"Civil readiness of duct bank, trench and tray",Ducts proved; bedding ≥ 100 mm; tray installed and identified; no standing water,IEC 61936-1,Each section,H,S,S,FR-02-05,true
+6.2.1,B – Material receipt,Drum receipt inspection and certification,Drum data and factory test certificate complete; no sheath or drum damage,IEC 60502-1 / -2,Every drum,H,S,R,FR-02-01,true
+6.2.3,B – Material receipt,Pre-laying insulation resistance test,LV ≥ 100 MΩ at 1 kV DC; MV ≥ 500 MΩ at 2.5 kV DC,IEC 60502-1 / -2,Every drum,H,W,S,FR-02-03,true
+6.3.2,C – Route preparation,Segregation of power from control and instrumentation cable,≥ 300 mm separation or metallic barrier; crossings at right angles,IEC 61000-5-2,Each route,S,W,S,FR-02-05,false
+6.4.1,D – Pulling,Pulling operation and tension control,"Tension ≤ 50 N/mm² Cu, ≤ 30 N/mm² Al; speed ≤ 10 m/min; no sheath abrasion",IEC 60502-2 / OEM,Every pull,S,S,S,FR-02-02,false
+6.5.1,E – Dressing,Above-ground dressing and securing,"Single layer, straight, no crossing; ties at 1.5 m and at every bend",IEC 61537 / OEM,Each run,H,W,S,FR-02-05,true
+6.5.2,E – Dressing,Bending radius verification,"≥ 12 × D single-core, ≥ 15 × D multi-core, or OEM value",IEC 60502-1 / -2,Every bend,S,S,S,FR-02-05,false
+6.6.1,F – Testing,Post-laying insulation resistance,LV ≥ 100 MΩ at 1 kV DC; MV ≥ 500 MΩ at 2.5 kV DC; not below 70 % of the pre-laying value,IEC 60502-1 / -2 / IEC 60364-6,Every cable,H,W,W,FR-02-03,true
+6.6.3,F – Testing,MV after-laying dielectric test (where specified),3.5 × U0 DC or 2.5 × U0 VLF for 15 min without breakdown,IEC 60502-4 / IEEE 400.2,Every MV circuit,H,H,W,FR-02-04,true
+6.7.1,G – Final,Final walk-down and punch list,No open item affecting completion; Annex A checklist signed,This MS,Each route,H,H,H,FR-02-05,true
