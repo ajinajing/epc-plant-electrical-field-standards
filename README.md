@@ -34,6 +34,7 @@ The commercial packs contain the full sets. What is here stays free and stays op
 | `samples/el-002-mv-lv-cable-itp-sample.json` | 10 inspection rows extracted from the MV & LV power cable laying ITP, as an open JSON schema (one object per inspection step, all columns named) |
 | `samples/el-002-mv-lv-cable-itp-sample.csv` | The same 10 rows as a flat CSV, for Excel or any import |
 | `LICENSE` | MIT for the schema and the checklist text |
+| `NOTICE` | What the MIT licence covers and what it does not (the commercial packs, third-party standards) |
 
 The sample is taken from work package **002 — MV & LV Power Cable Laying**, the most universal of the fourteen electrical work packages: almost every project, in every sector, lays power cable.
 
@@ -164,7 +165,7 @@ The samples here are free. The complete, editable sets are sold on Gumroad.
 
 The schema, the checklist text and the sample data in this repository are released under the **MIT Licence** — see [`LICENSE`](LICENSE). You may use, copy, modify and redistribute them, including commercially, provided the copyright notice is retained.
 
-The commercial packs sold on Gumroad are **not** covered by the MIT licence and remain copyright of Selphoria.
+The commercial packs sold on Gumroad are **not** covered by the MIT licence and remain copyright of Selphoria. The exact scope of the licence, and the position on third-party standards, is set out in [`NOTICE`](NOTICE).
 
 ## Feedback
 
