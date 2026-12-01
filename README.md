@@ -10,7 +10,7 @@ Maintained by **Selphoria** — built on 20+ years of overseas power plant and i
 
 | If you want | Open |
 |---|---|
-| **The 14-page sample book (PDF, 217 KB)** — contents pages, body text, tables and forms taken from the four paid field guides; black and white on every page, so it prints cleanly | [open in GitHub](free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) · [direct download](https://github.com/ajinajing/epc-plant-electrical-field-standards/raw/main/free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) |
+| **The 14-page sample book (PDF, 217 KB)** — contents pages, body text, tables and forms taken from the four paid field guides; black and white on every page, so it prints cleanly | **[download the PDF](https://github.com/ajinajing/epc-plant-electrical-field-standards/raw/main/free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf)** — one click, no signup · [preview it on GitHub](free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) |
 | **One complete document set, filled in the way a site team issues it** — MS, ITP, RA, ticked checklists, insulation and VLF test readings, released hold points and the document register for one cable pulling and termination package, in English and Korean | [selphoria.com/pewds/sample](https://selphoria.com/pewds/sample/) |
 | **The whole library** — 14 work packages / 42 editable documents, 172-page field notes, 15 troubleshooting cases with 8 templates, and the claim & backcharge pack | [ajinajing.gumroad.com](https://ajinajing.gumroad.com) |
 
@@ -204,7 +204,7 @@ Corrections from engineers who have used the rows on site are the most valuable 
 
 ## Links
 
-- **Free sample book, 14 pages (PDF)** — [`free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf`](free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) · [direct download](https://github.com/ajinajing/epc-plant-electrical-field-standards/raw/main/free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf)
+- **Free sample book, 14 pages (PDF)** — [download](https://github.com/ajinajing/epc-plant-electrical-field-standards/raw/main/free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) · [`free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf`](free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf)
 - **One complete document set, filled in (browser)** — https://selphoria.com/pewds/sample/
 - **Free $0+ copy on Gumroad** — https://ajinajing.gumroad.com/l/epc-complete-free-sample-book
 - **Whole library, current prices** — https://ajinajing.gumroad.com
