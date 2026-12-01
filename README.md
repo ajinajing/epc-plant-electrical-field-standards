@@ -2,7 +2,19 @@
 
 **Free field checklists and open MS / ITP / RA sample schemas for electrical and instrumentation engineers working on EPC, power plant, industrial plant and data center projects.**
 
-Maintained by **Selphoria** — built on 30+ years of overseas power plant and industrial plant electrical field practice.
+Maintained by **Selphoria** — built on 20+ years of overseas power plant and industrial plant electrical field practice.
+
+---
+
+## Start here — free, no signup
+
+| If you want | Open |
+|---|---|
+| **The 14-page sample book (PDF, 217 KB)** — contents pages, body text, tables and forms taken from the four paid field guides; black and white on every page, so it prints cleanly | [open in GitHub](free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) · [direct download](https://github.com/ajinajing/epc-plant-electrical-field-standards/raw/main/free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) |
+| **One complete document set, filled in the way a site team issues it** — MS, ITP, RA, ticked checklists, insulation and VLF test readings, released hold points and the document register for one cable pulling and termination package, in English and Korean | [selphoria.com/pewds/sample](https://selphoria.com/pewds/sample/) |
+| **The whole library** — 14 work packages / 42 editable documents, 172-page field notes, 15 troubleshooting cases with 8 templates, and the claim & backcharge pack | [ajinajing.gumroad.com](https://ajinajing.gumroad.com) |
+
+Nothing above asks for an account or an email address. The sample book is a file in this repository, three clicks from here; the filled-in set opens page by page in the browser, with no download at all.
 
 ---
 
@@ -33,10 +45,13 @@ The commercial packs contain the full sets. What is here stays free and stays op
 | `samples/incident-claim-48h-checklist.md` | A 48-hour field checklist for incidents and claims: what to secure, preserve, notify and quantify in the first two days — the hours that decide whether a claim survives |
 | `samples/el-002-mv-lv-cable-itp-sample.json` | 10 inspection rows extracted from the MV & LV power cable laying ITP, as an open JSON schema (one object per inspection step, all columns named) |
 | `samples/el-002-mv-lv-cable-itp-sample.csv` | The same 10 rows as a flat CSV, for Excel or any import |
+| `free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf` | The 14-page free sample book: excerpts of the four paid field guides in one A4 PDF, every page black and white. Free to download, read and print — **not** MIT licensed (see below) |
 | `LICENSE` | MIT for the schema and the checklist text |
 | `NOTICE` | What the MIT licence covers and what it does not (the commercial packs, third-party standards) |
 
 The sample is taken from work package **002 — MV & LV Power Cable Laying**, the most universal of the fourteen electrical work packages: almost every project, in every sector, lays power cable.
+
+**Licence boundary.** The MIT licence covers the checklist text, the JSON/CSV schema and the sample data — the files under `samples/`. It does **not** cover `free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf`, which is a published Selphoria product: download it, read it, print it and link to it freely, but do not redistribute, re-upload or resell it. [`NOTICE`](NOTICE) states the same boundary.
 
 ---
 
@@ -131,23 +146,37 @@ The same document set is issued unchanged across sectors; only the project speci
 
 ## The full document sets
 
-The samples here are free. The complete, editable sets are sold on Gumroad.
+What is published here stays free. The complete, editable sets are sold on Gumroad, and the whole catalogue is at **https://ajinajing.gumroad.com**.
 
-- **Free — 6-page PDF, Incidents & Claims summary**
+- **Complete Free Sample Book — 14 pages (US$0+, the same PDF as in `free-sample/`)**
+  https://ajinajing.gumroad.com/l/epc-complete-free-sample-book
+  The four paid guides excerpted into one book. Name a fair price, including zero — useful if you want it through Gumroad rather than GitHub.
+
+- **Incidents & Claims — free chapter summary — 6 pages (US$0+)**
   https://ajinajing.gumroad.com/l/epc-incidents-claims-free-summary
-  The field checklist this repository summarises, in printable form.
+  The 48-hour field checklist this repository summarises, in printable form.
 
-- **EPC Plant Electrical Field Notes — 10 chapters, 172 pages (US$19)**
+- **EPC Plant Electrical Field Notes — 10 chapters, 172 pages (US$9)**
   https://ajinajing.gumroad.com/l/epc-plant-electrical-field-notes
   The site know-how behind the checklists: what goes wrong on an electrical site, why, and what the engineer in front of it does about it.
 
-- **WP-002 MV / LV Power Cable Laying — sample pack (US$19, editable Word + Excel)**
+- **EL-002 MV / LV Power Cable Laying — sample pack (US$9, editable Word + Excel)**
   https://ajinajing.gumroad.com/l/el-002-mv-lv-power-cable-laying-sample-pack
   The full work package the sample schema here is taken from: `[PROJ]-EL-MS-002` method statement, `[PROJ]-EL-ITP-002` inspection & test plan (all 18 inspection rows, not the 10 published here), `[PROJ]-EL-RA-002` risk assessment, and the record forms — Word and Excel, rebrandable.
 
-- **Electrical MS / ITP / RA Master Pack, 14 work packages / 42 documents (US$149 — launch offer US$99 with code `EARLY20`)**
+- **15 EPC Field Troubleshooting Cases + 8 Excel & Word Templates (US$19)**
+  https://ajinajing.gumroad.com/l/epc-field-troubleshooting-cases-templates
+  Fifteen site problems in the order a junior engineer meets them, each ending in three checks for that day, plus the eight working files (backcharge, delay & LD, PCR register, punch list, claim sheet, contract red flags, transformer pre-energisation, site letters).
+
+- **Claim, Backcharge & EOT Pro Pack (US$9)**
+  https://ajinajing.gumroad.com/l/epc-claim-backcharge-eot-pro-pack
+  Liability grading, the nine-step evidence chain, EOT day counting, five calculation forms and three response letters.
+
+- **Electrical & Instrumentation MS / ITP / RA Master Pack — 14 work packages / 42 documents (US$49)**
   https://ajinajing.gumroad.com/l/electrical-ms-itp-ra-master-pack-vol2
-  All fourteen work packages, interlocked on one numbering scheme, one step numbering and one record set, plus the master document register and the PDF manual. Individual licence; a team / corporate licence tier is available on the same page.
+  All fourteen work packages, interlocked on one numbering scheme, one step numbering and one record set, plus the master document register and the 62-page PDF manual. Individual licence; a team / corporate licence tier is available on the same page.
+
+**Launch code.** The four individual titles above ($9–$19) carry the code `FIRST5`: the first five buyers of each pay **$1** at checkout in exchange for an honest rating and review. The $49 master pack and the two free items do not carry it.
 
 *Prices and offers are as published on Gumroad and may change there. Check the product page for the current price and licence terms.*
 
@@ -170,3 +199,14 @@ The commercial packs sold on Gumroad are **not** covered by the MIT licence and 
 ## Feedback
 
 Corrections from engineers who have used the rows on site are the most valuable contribution this repository can get — a wrong acceptance value, a missing hold point, a step that does not survive contact with a real cable drum. Open an issue with the step number and the clause you are relying on.
+
+---
+
+## Links
+
+- **Free sample book, 14 pages (PDF)** — [`free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf`](free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf) · [direct download](https://github.com/ajinajing/epc-plant-electrical-field-standards/raw/main/free-sample/Selphoria_EPC_Master_Free_Sample_Book_EN.pdf)
+- **One complete document set, filled in (browser)** — https://selphoria.com/pewds/sample/
+- **Free $0+ copy on Gumroad** — https://ajinajing.gumroad.com/l/epc-complete-free-sample-book
+- **Whole library, current prices** — https://ajinajing.gumroad.com
+
+Selphoria · EPC Field Library · Free sample book edition, November 2026
